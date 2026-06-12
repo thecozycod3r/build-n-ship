@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build n Ship — Custom Software for Small Business, Shipped in Weeks</title>
+<meta name="description" content="We build custom internal tools — leave management, work trackers, CRMs and more — tailored to your business and shipped in weeks. Starting from ₹15K.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Build n Ship",
+      "description": "Custom software and websites for small businesses, shipped in weeks. Leave management systems, employee work trackers, CRMs, and websites for traditional businesses going digital.",
+      "email": "dhruv@digitaladvantagemedia.com",
+      "telephone": "+91-98861-74621",
+      "areaServed": "IN",
+      "priceRange": "Starting from ₹15,000"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How is custom software different from buying SaaS?", "acceptedAnswer": {"@type": "Answer", "text": "SaaS is built for the average company — you bend your process to fit it and pay per user forever. Build n Ship builds the tool around your process, you pay once for the build, and you own the code, data, and hosting outright."}},
+        {"@type": "Question", "name": "How long does a custom software build take?", "acceptedAnswer": {"@type": "Answer", "text": "Most projects ship in 2–6 weeks depending on scope, with a committed delivery date in a written fixed-price quote and weekly demos along the way."}},
+        {"@type": "Question", "name": "How much does custom software for a small business cost?", "acceptedAnswer": {"@type": "Answer", "text": "Build n Ship projects start from ₹15,000 with fixed-scope, fixed-price quotes. The exact price depends on modules and integrations."}},
+        {"@type": "Question", "name": "Do we need technical people to use a custom tool?", "acceptedAnswer": {"@type": "Answer", "text": "No. Build n Ship handles hosting, deployment, and training. Every build includes 30 days of post-launch support."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0e1726; --ink-2:#3b4759; --muted:#67748c;
+    --bg:#f7f8fb; --card:#ffffff; --line:#e6e9f0;
+    --accent:#2563eb; --accent-d:#1d4ed8; --accent-soft:#eaf0fe;
+    --green:#0f9d58; --green-soft:#e7f6ee;
+    --dark:#0b1220; --dark-2:#101a30;
+    --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.2;letter-spacing:-.02em}
+  a{text-decoration:none;color:inherit}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px;transition:.18s ease;cursor:pointer;border:1px solid transparent}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-d);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#1c2a44;transform:translateY(-1px)}
+  .pill{display:inline-block;font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:99px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:19px;letter-spacing:-.02em}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:28px;font-size:14.5px;font-weight:500;color:var(--ink-2)}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{padding:9px 18px;font-size:14px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark-2) 55%,#13234a 100%);color:#fff;padding:88px 0 96px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.35),transparent 65%)}
+  .hero .wrap{position:relative;z-index:1}
+  .hero .pill{background:rgba(37,99,235,.18);color:#9db9f5;border:1px solid rgba(37,99,235,.4);margin-bottom:22px}
+  .hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;max-width:780px}
+  .hero h1 em{font-style:normal;color:#7ea6f8}
+  .hero p.sub{margin:22px 0 34px;font-size:18.5px;color:#b9c3d8;max-width:640px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:48px;margin-top:56px;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:26px;font-weight:800}
+  .hero-stats span{font-size:13.5px;color:#8e9bb5}
+
+  /* Sections */
+  section{padding:84px 0}
+  .kicker{color:var(--accent);font-weight:700;font-size:13.5px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+  .sec-h{font-size:clamp(26px,3.4vw,38px);font-weight:800;max-width:680px}
+  .sec-p{color:var(--muted);font-size:16.5px;max-width:640px;margin-top:14px}
+
+  /* Product cards */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+  @media(max-width:920px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.18s ease;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(14,23,38,.09);border-color:#cdd8ee}
+  .card .icon{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px}
+  .card h3{font-size:18.5px;margin-bottom:8px}
+  .card p{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+  .card ul{list-style:none;font-size:14px;color:var(--ink-2);margin-bottom:18px}
+  .card li{padding:4px 0 4px 24px;position:relative}
+  .card li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+  .card .tag{margin-top:auto}
+  .tag{background:var(--green-soft);color:var(--green)}
+
+  /* Customize band */
+  .band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .band-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  @media(max-width:860px){.band-grid{grid-template-columns:1fr;gap:36px}}
+  .band ul.big{list-style:none;margin-top:8px}
+  .band ul.big li{padding:14px 0 14px 38px;position:relative;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--ink-2)}
+  .band ul.big li:last-child{border-bottom:none}
+  .band ul.big li::before{content:"→";position:absolute;left:4px;color:var(--accent);font-weight:700}
+  .band ul.big b{color:var(--ink)}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:46px;counter-reset:step}
+  @media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .step .num{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14.5px;margin-bottom:14px}
+  .step h3{font-size:16px;margin-bottom:6px}
+  .step p{font-size:13.5px;color:var(--muted)}
+  .step .time{display:inline-block;margin-top:10px;font-size:12px;font-weight:600;color:var(--accent)}
+
+  /* Pricing */
+  .price-card{background:linear-gradient(150deg,var(--dark),#142446);color:#fff;border-radius:22px;padding:52px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;margin-top:46px}
+  @media(max-width:860px){.price-card{grid-template-columns:1fr;padding:36px}}
+  .price-card .amount{font-size:clamp(40px,5vw,58px);font-weight:800;letter-spacing:-.03em}
+  .price-card .amount small{font-size:17px;font-weight:500;color:#9aa8c4}
+  .price-card p{color:#b9c3d8;font-size:15.5px;margin-top:12px}
+  .price-card ul{list-style:none;margin-top:6px}
+  .price-card li{padding:9px 0 9px 28px;position:relative;font-size:15px;color:#dfe6f3}
+  .price-card li::before{content:"✓";position:absolute;left:0;color:#5b8ef7;font-weight:700}
+  .price-ctas{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+
+  /* FAQ */
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-top:12px}
+  details summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details summary::after{content:"+";font-size:20px;color:var(--accent);font-weight:600}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:12px;color:var(--muted);font-size:14.5px}
+
+  /* Contact */
+  .contact{background:var(--dark);color:#fff;text-align:center}
+  .contact h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+  .contact p{color:#b9c3d8;margin:16px auto 34px;max-width:540px;font-size:17px}
+  .contact-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .contact .alt{margin-top:22px;font-size:14.5px;color:#8e9bb5}
+  .contact .alt a{color:#7ea6f8;font-weight:600}
+
+  footer{background:var(--dark);color:#6b7a99;padding:28px 0;border-top:1px solid rgba(255,255,255,.08);font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:#8e9bb5}footer a:hover{color:#cdd8ee}
+
+  /* ===== Fancy UI & scroll animations ===== */
+  /* Scroll progress bar */
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#2563eb,#7ea6f8);z-index:100;transition:width .1s linear}
+  /* Nav shadow on scroll */
+  nav.scrolled{box-shadow:0 6px 24px rgba(14,23,38,.08)}
+  /* Reveal-on-scroll */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+  /* Hero entrance + animated gradient text */
+  .hero .pill,.hero h1,.hero .sub,.hero-ctas,.hero-stats{animation:rise .8s cubic-bezier(.16,1,.3,1) both}
+  .hero .sub{animation-delay:.12s}.hero-ctas{animation-delay:.22s}.hero-stats{animation-delay:.34s}
+  @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  .hero h1 em{background:linear-gradient(90deg,#7ea6f8,#a78bfa,#7ea6f8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s linear infinite}
+  @keyframes shimmer{to{background-position:200% center}}
+  /* Floating glow orbs in hero */
+  .hero::before{content:"";position:absolute;left:-140px;bottom:-200px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.22),transparent 65%);animation:float 9s ease-in-out infinite}
+  .hero::after{animation:float 11s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(34px)}}
+  /* Card polish: gradient top border + icon pop */
+  .card{position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#2563eb,#a78bfa);transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+  .card:hover::before{transform:scaleX(1)}
+  .card .icon{transition:.3s cubic-bezier(.34,1.56,.64,1)}
+  .card:hover .icon{transform:scale(1.12) rotate(-6deg);background:#dbe7fe}
+  .card-link{margin-top:12px;font-size:14px;font-weight:600;color:var(--accent)}
+  .card-link:hover{text-decoration:underline}
+  /* Step number pulse on hover */
+  .step{transition:.18s ease}
+  .step:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(14,23,38,.07)}
+  .step:hover .num{background:var(--accent)}
+  .step .num{transition:.2s}
+  /* Price card shine sweep */
+  .price-card{position:relative;overflow:hidden}
+  .price-card::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.07),transparent);transform:skewX(-20deg);animation:shine 5.5s ease-in-out infinite}
+  @keyframes shine{0%,60%{left:-80%}100%{left:160%}}
+  /* Back-to-top */
+  #toTop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;border:none;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:0 8px 22px rgba(14,23,38,.25)}
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent);transform:translateY(-3px)}
+  /* Nav link animated underline */
+  .nav-links a{position:relative;padding-bottom:3px}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .28s ease}
+  .nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+  /* Card icons idle float (staggered) */
+  .card .icon{animation:bob 4s ease-in-out infinite}
+  .grid .card:nth-child(2n) .icon{animation-delay:1s}
+  .grid .card:nth-child(3n) .icon{animation-delay:2s}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+  .card:hover .icon{animation-play-state:paused}
+  /* Contact section breathing glow */
+  .contact{position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;left:50%;top:50%;width:680px;height:680px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.22),transparent 60%);animation:breathe 6s ease-in-out infinite;pointer-events:none}
+  @keyframes breathe{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}}
+  .contact .wrap{position:relative;z-index:1}
+  /* FAQ open polish */
+  details{transition:box-shadow .25s}
+  details[open]{box-shadow:0 8px 24px rgba(14,23,38,.07)}
+  /* Magnetic buttons */
+  .btn{will-change:transform}
+  /* Rotating words in hero sub */
+  #rotator{color:#7ea6f8;font-weight:600;display:inline-block;transition:opacity .25s,transform .25s}
+  #rotator.swap{opacity:0;transform:translateY(8px)}
+  /* Scroll cue (mouse) at hero bottom */
+  .scroll-cue{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.35);border-radius:14px;z-index:1}
+  .scroll-cue:hover{border-color:rgba(255,255,255,.7)}
+  .scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#7ea6f8;animation:cue 1.8s ease-in-out infinite}
+  @keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+  /* Marquee ticker */
+  .ticker{background:var(--dark);border-top:1px solid rgba(255,255,255,.07);overflow:hidden;padding:13px 0}
+  .ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite}
+  .ticker:hover .ticker-track{animation-play-state:paused}
+  .ticker b{color:#8fa9e8;margin:0 20px;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+  .ticker i{color:#3f4f73;font-style:normal}
+  @keyframes tick{to{transform:translateX(-50%)}}
+  /* Drifting dot grid behind sections */
+  #products,#process{background-image:radial-gradient(circle,#dde4f1 1px,transparent 1.6px);background-size:26px 26px;animation:pan 70s linear infinite}
+  @keyframes pan{to{background-position:520px 260px}}
+  /* Step number pop-in */
+  .step.reveal.in .num{animation:pop .55s cubic-bezier(.34,1.56,.64,1) both}
+  @keyframes pop{from{transform:scale(.2)}to{transform:scale(1)}}
+  /* Why-custom arrows nudge */
+  .band ul.big li::before{transition:transform .25s}
+  .band ul.big li:hover::before{transform:translateX(6px)}
+  /* Cursor spotlight inside cards */
+  .card::after{content:"";position:absolute;inset:0;border-radius:var(--radius);background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(37,99,235,.12),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+  .card:hover::after{opacity:1}
+  /* Animated gradient border on price card */
+  .price-card{border:1.5px solid transparent;background:linear-gradient(150deg,var(--dark),#142446) padding-box,linear-gradient(120deg,#2563eb,#a78bfa,#60a5fa,#2563eb) border-box;background-size:auto,300% 100%;animation:borderpan 7s linear infinite}
+  @keyframes borderpan{to{background-position:0 0,300% 0}}
+  @media(prefers-reduced-motion:reduce){.card .icon,.contact::before,.hero h1 em,.price-card,.price-card::after,.ticker-track,.scroll-cue::after,#products,#process,.step .num{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#" class="logo">Build <span>n</span> Ship</a>
+    <div class="nav-links">
+      <a href="#products">What we build</a>
+      <a href="#why">Why custom</a>
+      <a href="#process">Process</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#contact" class="btn btn-primary nav-cta">Get a quote</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <canvas id="hero3d" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none"></canvas>
+  <div class="wrap">
+    <span class="pill">Custom software, without the agency drag</span>
+    <h1>Software built around <em>your business</em> — shipped in weeks, not months.</h1>
+    <p class="sub">Off-the-shelf tools force you to work their way. We build <span id="rotator">leave management systems</span> — tailored to exactly how your team already works.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">Book a free discovery call</a>
+      <a href="#products" class="btn btn-ghost">See what we build</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>2–6 wks</b><span>Typical build time</span></div>
+      <div><b>100%</b><span>Tailored to your workflow</span></div>
+      <div><b>Fixed</b><span>Scope &amp; price, no surprises</span></div>
+      <div><b>Yours</b><span>You own the code &amp; data</span></div>
+    </div>
+  </div>
+  <a href="#products" class="scroll-cue" aria-label="Scroll to products"></a>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <b>Leave Management</b><i>✦</i><b>Work Trackers</b><i>✦</i><b>Attendance &amp; Shifts</b><i>✦</i><b>CRM &amp; Pipelines</b><i>✦</i><b>Quotes &amp; Invoicing</b><i>✦</i><b>Inventory</b><i>✦</i><b>Websites</b><i>✦</i><b>Shipped in Weeks</b><i>✦</i>
+    <b>Leave Management</b><i>✦</i><b>Work Trackers</b><i>✦</i><b>Attendance &amp; Shifts</b><i>✦</i><b>CRM &amp; Pipelines</b><i>✦</i><b>Quotes &amp; Invoicing</b><i>✦</i><b>Inventory</b><i>✦</i><b>Websites</b><i>✦</i><b>Shipped in Weeks</b><i>✦</i>
+  </div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <div class="kicker">What we build</div>
+    <h2 class="sec-h">Internal tools your team will actually use</h2>
+    <p class="sec-p">These are starting points, not products in a box. Every build is customized to your policies, your approval chains, and your way of working.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🗓️</div>
+        <h3>Leave Management System</h3>
+        <p>Replace WhatsApp messages and spreadsheets with one clean system.</p>
+        <ul>
+          <li>Your leave types &amp; policies</li>
+          <li>Multi-level approvals</li>
+          <li>Balance tracking &amp; reports</li>
+        </ul>
+        <span class="pill tag">Customized to your policies</span>
+        <a href="leave-management-system.html" class="card-link">Learn more →</a>
+      </div>
+      <div class="card">
+        <div class="icon">⏱️</div>
+        <h3>Employee Work Tracker</h3>
+        <p>Know what's getting done — without micromanaging anyone.</p>
+        <ul>
+          <li>Daily logs &amp; task boards</li>
+          <li>Productivity dashboards</li>
+          <li>Client/project-wise hours</li>
+        </ul>
+        <span class="pill tag">Customized to your teams</span>
+        <a href="employee-work-tracker.html" class="card-link">Learn more →</a>
+      </div>
+      <div class="card">
+        <div class="icon">🕐</div>
+        <h3>Attendance &amp; Shift Scheduler</h3>
+        <p>Shifts, check-ins, and overtime — handled automatically.</p>
+        <ul>
+          <li>Geo / selfie check-in options</li>
+          <li>Shift &amp; roster planning</li>
+          <li>Payroll-ready exports</li>
+        </ul>
+        <span class="pill tag">Customized to your shifts</span>
+      </div>
+      <div class="card">
+        <div class="icon">🤝</div>
+        <h3>Client &amp; Project Tracker</h3>
+        <p>A lightweight CRM shaped around how you actually sell and deliver.</p>
+        <ul>
+          <li>Your pipeline stages</li>
+          <li>Follow-up reminders</li>
+          <li>Project status at a glance</li>
+        </ul>
+        <span class="pill tag">Customized to your pipeline</span>
+      </div>
+      <div class="card">
+        <div class="icon">🧾</div>
+        <h3>Quotes &amp; Invoicing</h3>
+        <p>From estimate to invoice to payment reminder — in your format.</p>
+        <ul>
+          <li>Branded quotes in minutes</li>
+          <li>Tax &amp; numbering rules built in</li>
+          <li>Outstanding payment tracking</li>
+        </ul>
+        <span class="pill tag">Customized to your billing</span>
+      </div>
+      <div class="card">
+        <div class="icon">🌐</div>
+        <h3>Websites for Going Digital</h3>
+        <p>Run a traditional business? We bring it online — properly.</p>
+        <ul>
+          <li>Modern site that wins trust</li>
+          <li>Online enquiries &amp; bookings</li>
+          <li>Google-ready &amp; mobile-first</li>
+        </ul>
+        <span class="pill tag">Customized to your business</span>
+        <a href="websites-for-traditional-businesses.html" class="card-link">Learn more →</a>
+      </div>
+      <div class="card">
+        <div class="icon">📦</div>
+        <h3>Inventory &amp; Stock Tracker</h3>
+        <p>Real-time stock levels across locations, minus the spreadsheet chaos.</p>
+        <ul>
+          <li>Low-stock alerts</li>
+          <li>Multi-location tracking</li>
+          <li>Purchase &amp; usage history</li>
+        </ul>
+        <span class="pill tag">Customized to your stock flow</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="band">
+  <div class="wrap band-grid">
+    <div>
+      <div class="kicker">Why custom</div>
+      <h2 class="sec-h">SaaS makes you adapt. We adapt to you.</h2>
+      <p class="sec-p">Generic tools come with features you don't need, miss the ones you do, and charge per-seat forever. A custom build fits your business on day one — and you own it.</p>
+    </div>
+    <div>
+      <ul class="big">
+        <li><b>Built around your workflow</b> — your approval chains, your terminology, your reports. No workarounds.</li>
+        <li><b>No per-user fees</b> — pay once to build it. Add your whole team without the bill growing.</li>
+        <li><b>You own everything</b> — code, data, and hosting. No vendor lock-in, ever.</li>
+        <li><b>Grows with you</b> — need a new module next quarter? We extend what you have.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2 class="sec-h">From first call to shipped product</h2>
+    <p class="sec-p">A simple, fixed-scope process. You'll see working software every week — not a big reveal at the end.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Discovery call</h3><p>We learn how your team works today and where the friction is. Free, no obligation.</p><span class="time">30–45 min</span></div>
+      <div class="step"><div class="num">2</div><h3>Scope &amp; quote</h3><p>You get a fixed scope, fixed price, and a delivery date in writing.</p><span class="time">2–3 days</span></div>
+      <div class="step"><div class="num">3</div><h3>Build</h3><p>We build in weekly sprints with demos every week, so you steer as we go.</p><span class="time">2–5 weeks</span></div>
+      <div class="step"><div class="num">4</div><h3>Ship &amp; train</h3><p>We deploy, migrate your data, and train your team until they're comfortable.</p><span class="time">~1 week</span></div>
+      <div class="step"><div class="num">5</div><h3>Support</h3><p>30 days of included support post-launch, with ongoing plans if you want them.</p><span class="time">30 days incl.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="kicker">Pricing</div>
+    <h2 class="sec-h">Simple, fixed pricing</h2>
+    <div class="price-card">
+      <div>
+        <div class="amount"><small style="display:block;margin-bottom:4px">Starting from</small>₹15K</div>
+        <p>One fixed price for a complete, custom-built tool — scoped upfront so there are no surprise invoices. Exact pricing depends on modules and integrations; you'll have a written quote within days of our first call.</p>
+        <div class="price-ctas">
+          <a href="mailto:dhruv@digitaladvantagemedia.com?subject=Build%20n%20Ship%20—%20Project%20Inquiry" class="btn btn-primary">Email us</a>
+          <a href="tel:+919886174621" class="btn btn-ghost">Call now</a>
+        </div>
+      </div>
+      <div>
+        <ul>
+          <li>Full custom build, tailored to your workflow</li>
+          <li>Web app, mobile-friendly out of the box</li>
+          <li>Data migration from spreadsheets / old tools</li>
+          <li>Team training &amp; documentation</li>
+          <li>30 days of post-launch support</li>
+          <li>You own the code, data &amp; hosting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">FAQ</div>
+    <h2 class="sec-h">Questions owners usually ask</h2>
+    <div style="max-width:760px;margin-top:34px">
+      <details open>
+        <summary>How is this different from buying SaaS?</summary>
+        <p>SaaS is built for the average company — you bend your process to fit it and pay per user, forever. We build the tool around <b>your</b> process, you pay once for the build, and you own it outright.</p>
+      </details>
+      <details>
+        <summary>What if my use case isn't listed above?</summary>
+        <p>The cards above are just common starting points. If your team runs on spreadsheets, WhatsApp, or paper for any process, we can almost certainly turn it into a clean custom tool. Tell us the problem on a discovery call.</p>
+      </details>
+      <details>
+        <summary>How long does a build take?</summary>
+        <p>Most projects ship in 2–6 weeks depending on scope. You'll get a committed delivery date in your written quote, and weekly demos along the way.</p>
+      </details>
+      <details>
+        <summary>What happens after launch?</summary>
+        <p>Every build includes 30 days of support. After that, you can run it yourself (you own everything) or keep us on a light monthly plan for changes and new features.</p>
+      </details>
+      <details>
+        <summary>Do we need technical people on our side?</summary>
+        <p>No. We handle everything — hosting, deployment, and training. If you can use WhatsApp and email, your team can use what we build.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Tell us what's slowing your team down.</h2>
+    <p>A 30-minute call is all it takes to scope it. You'll have a fixed quote in days — and working software in weeks.</p>
+    <div class="contact-ctas">
+      <a href="mailto:dhruv@digitaladvantagemedia.com?subject=Build%20n%20Ship%20—%20Project%20Inquiry" class="btn btn-primary">📧 Email us</a>
+      <a href="tel:+919886174621" class="btn btn-ghost">📞 Call now · +91 98861 74621</a>
+    </div>
+    <p class="alt">Or write directly to <a href="mailto:dhruv@digitaladvantagemedia.com">dhruv@digitaladvantagemedia.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#aebbd6">Build n Ship</b> — custom software for small business.</div>
+    <div><a href="custom-software-for-small-business.html">Custom Software</a> · <a href="leave-management-system.html">Leave Management</a> · <a href="employee-work-tracker.html">Work Tracker</a> · <a href="websites-for-traditional-businesses.html">Websites</a></div>
+    <div>© 2026 Build n Ship · All rights reserved</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ===== 3D hero background (Three.js): plexus network + particle field + wireframe shapes,
+       reacting to mouse AND scroll ===== */
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canvas=document.getElementById('hero3d');
+  if(reduce||!window.THREE||!canvas){if(canvas)canvas.remove();return;}
+  try{
+    var hero=canvas.parentElement;
+    var renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});
+    renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+    var scene=new THREE.Scene();
+    var camera=new THREE.PerspectiveCamera(60,1,0.1,100);
+    camera.position.z=14;
+
+    // --- Far particle field (depth backdrop) ---
+    var N=420,pos=new Float32Array(N*3);
+    for(var i=0;i<N*3;i++)pos[i]=(Math.random()-0.5)*34;
+    var geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+    var pts=new THREE.Points(geo,new THREE.PointsMaterial({color:0x5b8ef7,size:0.07,transparent:true,opacity:0.65}));
+    scene.add(pts);
+
+    // --- Plexus network: drifting nodes + lines between near neighbours ---
+    var PN=120,nodes=[],npos=new Float32Array(PN*3);
+    for(var i=0;i<PN;i++){
+      nodes.push({
+        p:new THREE.Vector3((Math.random()-.5)*22,(Math.random()-.5)*12,(Math.random()-.5)*8-2),
+        v:new THREE.Vector3((Math.random()-.5)*.012,(Math.random()-.5)*.012,(Math.random()-.5)*.008)
+      });
+    }
+    var ngeo=new THREE.BufferGeometry();
+    ngeo.setAttribute('position',new THREE.BufferAttribute(npos,3));
+    scene.add(new THREE.Points(ngeo,new THREE.PointsMaterial({color:0x9db9f5,size:0.14,transparent:true,opacity:0.9})));
+    var MAXL=PN*8, lpos=new Float32Array(MAXL*6);
+    var lgeo=new THREE.BufferGeometry();
+    lgeo.setAttribute('position',new THREE.BufferAttribute(lpos,3));
+    var lines=new THREE.LineSegments(lgeo,new THREE.LineBasicMaterial({color:0x4a7df0,transparent:true,opacity:0.22}));
+    scene.add(lines);
+    var THRESH=3.1,T2=THRESH*THRESH;
+
+    // --- Wireframe shapes ---
+    function wire(geom,color,x,y,z,s,op){
+      var m=new THREE.Mesh(geom,new THREE.MeshBasicMaterial({color:color,wireframe:true,transparent:true,opacity:op}));
+      m.position.set(x,y,z);m.scale.setScalar(s);scene.add(m);return m;
+    }
+    var ico=wire(new THREE.IcosahedronGeometry(1,1),0x7ea6f8, 6.8, 1.2,-2,2.8,0.4);
+    var tor=wire(new THREE.TorusGeometry(1,0.32,12,48),0xa78bfa,-7.2,-2.4,-4,2.0,0.35);
+    var oct=wire(new THREE.OctahedronGeometry(1,0),0x5b8ef7,-4.8, 3.0,-6,1.5,0.4);
+    var dod=wire(new THREE.DodecahedronGeometry(1,0),0x8b5cf6, 4.6,-3.2,-7,1.3,0.3);
+    var knot=wire(new THREE.TorusKnotGeometry(0.8,0.22,64,10),0x60a5fa, 0,0,-9,1.6,0.18);
+
+    var mx=0,my=0;
+    addEventListener('mousemove',function(e){
+      mx=(e.clientX/innerWidth-0.5)*2;my=(e.clientY/innerHeight-0.5)*2;
+    },{passive:true});
+
+    // Scroll reaction: camera dolly + extra spin while hero is in view
+    var scrollP=0,lastY=scrollY,spin=0;
+    addEventListener('scroll',function(){
+      scrollP=Math.min(scrollY/Math.max(hero.offsetHeight,1),1.4);
+      spin+=(scrollY-lastY)*0.0009;
+      lastY=scrollY;
+    },{passive:true});
+
+    function resize(){
+      var w=hero.clientWidth,h=hero.clientHeight;
+      renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+    }
+    addEventListener('resize',resize);resize();
+
+    var t=0,visible=true;
+    new IntersectionObserver(function(en){visible=en[0].isIntersecting},{}).observe(hero);
+    (function loop(){
+      requestAnimationFrame(loop);
+      if(!visible)return;
+      t+=0.004; spin*=0.94; // scroll spin decays smoothly
+
+      // plexus drift + rebuild lines
+      var li=0;
+      for(var i=0;i<PN;i++){
+        var n=nodes[i];n.p.add(n.v);
+        if(Math.abs(n.p.x)>11)n.v.x*=-1;
+        if(Math.abs(n.p.y)>6.5)n.v.y*=-1;
+        if(n.p.z>2||n.p.z<-6)n.v.z*=-1;
+        npos[i*3]=n.p.x;npos[i*3+1]=n.p.y;npos[i*3+2]=n.p.z;
+      }
+      for(var i=0;i<PN;i++)for(var j=i+1;j<PN;j++){
+        if(li>=MAXL)break;
+        var a=nodes[i].p,b=nodes[j].p,dx=a.x-b.x,dy=a.y-b.y,dz=a.z-b.z;
+        if(dx*dx+dy*dy+dz*dz<T2){
+          lpos[li*6]=a.x;lpos[li*6+1]=a.y;lpos[li*6+2]=a.z;
+          lpos[li*6+3]=b.x;lpos[li*6+4]=b.y;lpos[li*6+5]=b.z;li++;
+        }
+      }
+      for(var k=li*6;k<MAXL*6;k++)lpos[k]=0;
+      ngeo.attributes.position.needsUpdate=true;
+      lgeo.attributes.position.needsUpdate=true;
+      lgeo.setDrawRange(0,li*2);
+
+      // ambient + scroll-driven motion
+      pts.rotation.y=t*0.5+spin*2;pts.rotation.x=Math.sin(t*0.5)*0.12+spin;
+      ico.rotation.x+=0.003+spin*0.5;ico.rotation.y+=0.004+spin;
+      tor.rotation.x+=0.004+spin;tor.rotation.z+=0.003;
+      oct.rotation.y+=0.005+spin;dod.rotation.x+=0.004+spin*0.7;dod.rotation.y+=0.003;
+      knot.rotation.y+=0.006+spin;knot.rotation.x+=0.002;
+      ico.position.y=1.2+Math.sin(t*2)*0.5;
+      tor.position.y=-2.4+Math.cos(t*1.6)*0.6;
+      dod.position.y=-3.2+Math.sin(t*1.8+2)*0.5;
+      var pulse=1+Math.sin(t*3)*0.05;ico.scale.setScalar(2.8*pulse);oct.scale.setScalar(1.5*(2-pulse));
+
+      // camera: mouse parallax + scroll dolly-out
+      camera.position.x+=(mx*1.6-camera.position.x)*0.04;
+      camera.position.y+=(-my*1.0-camera.position.y)*0.04;
+      camera.position.z+=((14+scrollP*7)-camera.position.z)*0.06;
+      camera.lookAt(scene.position);
+      renderer.render(scene,camera);
+    })();
+  }catch(e){canvas.remove();}
+})();
+
+/* ===== 3D tilt on product cards ===== */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(hover: none)').matches)return;
+  document.querySelectorAll('.card').forEach(function(card){
+    card.style.transformStyle='preserve-3d';
+    card.addEventListener('mousemove',function(e){
+      var r=card.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width-0.5, y=(e.clientY-r.top)/r.height-0.5;
+      card.style.transform='perspective(900px) rotateY('+(x*8)+'deg) rotateX('+(-y*8)+'deg) translateY(-4px)';
+      card.style.transition='transform .08s linear';
+      card.style.setProperty('--mx',((x+0.5)*100)+'%');
+      card.style.setProperty('--my',((y+0.5)*100)+'%');
+    });
+    card.addEventListener('mouseleave',function(){
+      card.style.transition='transform .45s cubic-bezier(.16,1,.3,1)';
+      card.style.transform='';
+    });
+  });
+})();
+
+/* ===== Rotating words in hero ===== */
+(function(){
+  var el=document.getElementById('rotator');
+  if(!el)return;
+  var words=['leave management systems','employee work trackers','attendance & shift schedulers','lightweight CRMs','quoting & invoicing tools','inventory trackers','websites that go digital'],i=0;
+  setInterval(function(){
+    el.classList.add('swap');
+    setTimeout(function(){
+      i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('swap');
+    },260);
+  },2600);
+})();
+
+/* ===== Magnetic buttons: pull gently toward the cursor ===== */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(hover: none)').matches)return;
+  document.querySelectorAll('.btn').forEach(function(btn){
+    btn.addEventListener('mousemove',function(e){
+      var r=btn.getBoundingClientRect();
+      var x=e.clientX-r.left-r.width/2, y=e.clientY-r.top-r.height/2;
+      btn.style.transform='translate('+x*0.18+'px,'+y*0.3+'px)';
+    });
+    btn.addEventListener('mouseleave',function(){
+      btn.style.transition='transform .4s cubic-bezier(.16,1,.3,1)';
+      btn.style.transform='';
+      setTimeout(function(){btn.style.transition=''},400);
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  // Scroll progress bar + nav shadow + back-to-top
+  var bar=document.getElementById('progress'),nav=document.getElementById('nav'),top=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max?h.scrollTop/max*100:0)+'%';
+    nav.classList.toggle('scrolled',h.scrollTop>10);
+    top.classList.toggle('show',h.scrollTop>600);
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'})});
+
+  // Reveal-on-scroll with stagger
+  var targets=document.querySelectorAll('.card,.step,.band-grid>div,.price-card,#faq details,.kicker,.sec-h,.sec-p');
+  targets.forEach(function(el){el.classList.add('reveal')});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          var el=e.target,sibs=Array.prototype.slice.call(el.parentElement.children),i=sibs.indexOf(el);
+          el.style.transitionDelay=Math.min(i*70,420)+'ms';
+          el.classList.add('in');io.unobserve(el);
+        }
+      });
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    targets.forEach(function(el){io.observe(el)});
+  } else { targets.forEach(function(el){el.classList.add('in')}); }
+})();
+</script>
+</body>
+</html>
